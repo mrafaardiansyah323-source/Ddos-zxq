@@ -1,0 +1,11 @@
+{
+  "threads": 800,
+  "duration": 600,
+  "mode": "brutal",
+  "timeout": 4,
+  "follow_redirects": true,
+  "http2": true,
+  "spoof_headers": true,
+  "path_randomize": true,
+  "ua_rotate": true
+}
